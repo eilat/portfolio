@@ -725,10 +725,15 @@ html.sheet-open { overflow: hidden; }
 /* ---------- CV pages (/cv/, /cv/he/): the PDF CVs as a live page ---------- */
 .cv-page main { padding-block: 120px 72px; }
 .cv-doc { max-width: 900px; margin-inline: auto; padding-inline: var(--gutter); }
-.cv-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 40px; }
+.cv-tools { display: flex; flex-wrap: wrap; align-items: center; margin-bottom: 32px; }
 .cv-tools .btn { padding: 11px 20px; }
 .cv-ico { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.cv-short { display: none; }
+/* Toolbar: round icon buttons at every width; the full name stays for screen readers and the cursor tag */
+.cv-tools { gap: 8px; }
+.cv-tools .btn, .cv-tools .pill { width: 46px; height: 46px; padding: 0; justify-content: center; gap: 0; }
+.cv-tools .cv-tl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cv-tools .pill.nude { width: auto; padding: 0 14px; gap: 6px; }
+.cv-short { font-size: 14px; font-weight: 500; }
 .cv-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 24px; padding-bottom: 16px; border-bottom: 1px solid var(--nude); }
 .cv-doc h1 { font: 400 clamp(30px, 4vw, 42px)/1.15 var(--body); letter-spacing: -.02em; }
 .cv-doc h1 .role { white-space: nowrap; }
@@ -762,11 +767,6 @@ html.sheet-open { overflow: hidden; }
 .cv-page [dir="ltr"] { unicode-bidi: isolate; }
 @media (max-width: 700px) {
   .cv-page main { padding-block: 132px 56px; }
-  .cv-tools { gap: 8px; margin-bottom: 28px; }
-  .cv-tools .btn, .cv-tools .pill { width: 46px; height: 46px; padding: 0; justify-content: center; gap: 0; }
-  .cv-tools .cv-tl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .cv-tools .pill.nude { width: auto; padding: 0 14px; gap: 6px; }
-  .cv-tools .cv-short { display: inline; font-size: 14px; font-weight: 500; }
   .cv-two { grid-template-columns: 1fr; }
   .cv-summary { font-size: 16px; }
 }
