@@ -15,7 +15,7 @@ IMG = ('.jpg', '.jpeg', '.png', '.webp', '.gif')
 # title, tag (field · kind), role line, and a few short points. Fill in from Eilat's words.
 ITEMS = [
     # dict(id='folder-name', title='', domain='', role='', bullets=[]),
-    dict(id='healing-plants', title='Healing Plants', domain='Branding · Print · Web',
+    dict(id='plants-heal', title='Plants Heal', live='https://plants-heal.com/en/home', domain='Branding · Print · Web',
          role='Branding, visual language, print and website design',
          bullets=['Branding and visual language.',
                   'Business cards and product stickers.',
@@ -38,7 +38,7 @@ for it in ITEMS:
     if not imgs:
         print('skip, no images:', it['id']); continue
     data.append(dict(id=it['id'], title=it['title'], domain=it.get('domain', ''), role=it.get('role', ''),
-                     bullets=it.get('bullets', []), images=imgs, phone=False, live=None))
+                     bullets=it.get('bullets', []), images=imgs, phone=False, live=it.get('live')))
     cover = 'thumb.jpg' if os.path.exists(f'{ROOT}/assets/print/{it["id"]}/thumb.jpg') else imgs[0]
     count = f' · {len(imgs)} images' if len(imgs) > 1 else ''
     tiles.append(f'''      <button class="more-item reveal" type="button" data-project="{e(it['id'])}" data-cursor="take a look">
