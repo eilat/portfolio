@@ -15,6 +15,12 @@ IMG = ('.jpg', '.jpeg', '.png', '.webp', '.gif')
 # title, tag (field · kind), role line, and a few short points. Fill in from Eilat's words.
 ITEMS = [
     # dict(id='folder-name', title='', domain='', role='', bullets=[]),
+    dict(id='healing-plants', title='Healing Plants', domain='Branding · Print · Web',
+         role='Branding, visual language, print and website design',
+         bullets=['Branding and visual language.',
+                  'Business cards and product stickers.',
+                  'Design and layout of a recipe booklet and a workshop workbook.',
+                  'Website design.']),
 ]
 
 def images(pid):

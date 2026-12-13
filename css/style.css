@@ -813,3 +813,21 @@ html.sheet-open { overflow: hidden; }
 .pd-intro { margin: clamp(20px, 3vw, 36px) 0 0; max-width: 40ch; font: 300 clamp(20px, 2.2vw, 28px)/1.35 var(--body); color: var(--ink-soft); }
 .pd-work { padding-bottom: clamp(60px, 9vw, 120px); }
 .pd-back { margin-top: clamp(40px, 6vw, 72px); }
+
+/* Closing card of More work: leads to the Print & digital page */
+.pd-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: clamp(20px, 4vw, 56px); margin-top: clamp(20px, 2.4vw, 28px); padding: clamp(20px, 3vw, 36px); border-radius: 14px; background: var(--blush); box-shadow: inset 0 0 0 1px var(--line); text-decoration: none; transition: background-color .3s; }
+.pd-card:hover, .pd-card:focus-visible { background: #f3e6dc; }
+.pd-text { display: grid; gap: 8px; justify-items: start; }
+.pd-text strong { font: 400 clamp(24px, 2.6vw, 34px)/1.1 var(--display); letter-spacing: -.02em; }
+.pd-text > span:not(.label):not(.pd-go) { color: var(--ink-soft); max-width: 38ch; }
+.pd-go { margin-top: 6px; font-weight: 500; font-size: 15px; }
+.pd-thumbs { position: relative; display: flex; justify-content: center; height: clamp(120px, 13vw, 170px); }
+.pd-thumbs img { position: absolute; top: 50%; height: 100%; width: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; box-shadow: 0 16px 30px -18px rgba(40, 25, 15, .5); translate: -50% -50%; transition: translate .6s var(--spring), rotate .6s var(--spring); }
+.pd-thumbs img:nth-child(1) { left: 50%; rotate: -6deg; translate: -78% -50%; }
+.pd-thumbs img:nth-child(2) { left: 50%; rotate: 2deg; z-index: 2; }
+.pd-thumbs img:nth-child(3) { left: 50%; rotate: 8deg; translate: -22% -50%; }
+.pd-card:hover .pd-thumbs img:nth-child(1) { translate: -95% -52%; rotate: -10deg; }
+.pd-card:hover .pd-thumbs img:nth-child(3) { translate: -5% -52%; rotate: 12deg; }
+.pd-inline { text-underline-offset: 3px; color: var(--ink); white-space: nowrap; }
+@media (max-width: 700px) { .pd-card { grid-template-columns: 1fr; } .pd-thumbs { height: 120px; margin-top: 8px; } }
+@media (prefers-reduced-motion: reduce) { .pd-thumbs img { transition: none; } }
