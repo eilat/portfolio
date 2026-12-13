@@ -282,7 +282,9 @@ if (zoomables.length) {
     const points = `<ul class="peek-points">${(p.bullets || []).map((b) => `<li>${esc(b)}</li>`).join('')}</ul>` +
       (p.live ? `<a class="pill peek-live" href="${p.live}" target="_blank" rel="noopener" data-cursor="see it live">Visit the live site <span aria-hidden="true">↗</span></a>` : '') +
       (p.links ? `<div class="peek-links">${p.links.map((l) => `<a class="pill peek-live" href="${l.href}" target="_blank" rel="noopener" data-cursor="see it live">${esc(l.label)} <span aria-hidden="true">↗</span></a>`).join('')}</div>` : '');
-    const src = (f) => f.includes('/') ? `assets/work/${f}` : `assets/work/${p.id}/${f}`;
+    // A page can keep its images elsewhere: data-root on the data script (e.g. "../assets/print/")
+    const root = dataEl.dataset.root || 'assets/work/';
+    const src = (f) => f.includes('/') ? `${root}${f}` : `${root}${p.id}/${f}`;
     const video = p.video ? `<div class="peek-video"><iframe src="${p.video}" title="${esc(p.title)} video" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>` : '';
     const shots = video + p.images.map((f, i) => `<img class="peek-shot" src="${src(f)}" alt="${esc(p.title)}, screen ${i + 1} of ${p.images.length}" loading="${i < 2 ? 'eager' : 'lazy'}">`).join('');
     const close = `<button class="peek-close" type="button" aria-label="Close" data-cursor="back to the work">${X}</button>`;

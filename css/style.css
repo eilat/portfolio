@@ -806,3 +806,10 @@ html.sheet-open { overflow: hidden; }
   .cv-doc h2 { margin-bottom: 3pt; }
   .cv-rows li { margin-top: 2pt; }
 }
+
+/* ---------- Print & digital page ---------- */
+.pd-page main { padding-top: 120px; }
+.pd-hero h1 { font-size: clamp(60px, 11.5vw, 180px); line-height: .9; letter-spacing: -.05em; }
+.pd-intro { margin: clamp(20px, 3vw, 36px) 0 0; max-width: 40ch; font: 300 clamp(20px, 2.2vw, 28px)/1.35 var(--body); color: var(--ink-soft); }
+.pd-work { padding-bottom: clamp(60px, 9vw, 120px); }
+.pd-back { margin-top: clamp(40px, 6vw, 72px); }
