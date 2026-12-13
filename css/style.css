@@ -812,6 +812,8 @@ html.sheet-open { overflow: hidden; }
 .pd-hero h1 { font-size: clamp(60px, 11.5vw, 180px); line-height: .9; letter-spacing: -.05em; }
 .pd-intro { margin: clamp(20px, 3vw, 36px) 0 0; max-width: 40ch; font: 300 clamp(20px, 2.2vw, 28px)/1.35 var(--body); color: var(--ink-soft); }
 .pd-work { padding-bottom: clamp(60px, 9vw, 120px); }
+/* two projects: two equal large tiles side by side (stacked on small screens) */
+.pd-list > :first-child:nth-last-child(2), .pd-list > :first-child:nth-last-child(2) ~ * { grid-column: span 2; grid-row: span 2; }
 .pd-back { margin-top: clamp(40px, 6vw, 72px); }
 
 /* Closing card of More work: leads to the Print & digital page */

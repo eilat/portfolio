@@ -21,6 +21,11 @@ ITEMS = [
                   'Business cards and product stickers.',
                   'Design and layout of a recipe booklet and a workshop workbook.',
                   'Website design.']),
+    dict(id='michal-levin', title='Michal Levin', domain='Rebranding · Packaging',
+         role='Rebranding, new product lines and seasonal packaging',
+         bullets=['Rebranding and design for new product lines.',
+                  'Seasonal themed gift boxes.',
+                  'Labels and boxes for the products inside them.']),
 ]
 
 def images(pid):
