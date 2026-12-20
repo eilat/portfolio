@@ -814,6 +814,8 @@ html.sheet-open { overflow: hidden; }
 .pd-work { padding-bottom: clamp(60px, 9vw, 120px); }
 /* two projects: two equal large tiles side by side (stacked on small screens) */
 .pd-list > :first-child:nth-last-child(2), .pd-list > :first-child:nth-last-child(2) ~ * { grid-column: span 2; grid-row: span 2; }
+/* three projects: a big tile on the left, the other two stacked beside it */
+@media (min-width: 861px) { .pd-list > .more-item:first-child:nth-last-child(3) ~ .more-item { grid-column: span 2; grid-row: span 1; } }
 .pd-back { margin-top: clamp(40px, 6vw, 72px); }
 
 /* Closing card of More work: leads to the Print & digital page */

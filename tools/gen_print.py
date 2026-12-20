@@ -26,6 +26,11 @@ ITEMS = [
          bullets=['Rebranding and design for new product lines.',
                   'Seasonal themed gift boxes.',
                   'Labels and boxes for the products inside them.']),
+    dict(id='meshek-52', title='Meshek 52', domain='Branding · Labels · Print',
+         role='Logo, product labels and business cards for a family farm',
+         bullets=['A logo and visual language for three product lines: olive oil, honey and garden plants.',
+                  'Labels for olive oil tins, honey jars and plant pots.',
+                  'Business cards for each product line.']),
 ]
 
 def images(pid):
