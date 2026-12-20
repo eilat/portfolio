@@ -9,7 +9,7 @@ project popup (split on desktop, a sheet from below on mobile) with all its imag
 import html, json, os, sys
 ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
 e = html.escape
-V = '20261214a'
+V = '20261220a'
 IMG = ('.jpg', '.jpeg', '.png', '.webp', '.gif')
 
 # title, tag (field · kind), role line, and a few short points. Fill in from Eilat's words.
